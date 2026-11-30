@@ -14,7 +14,7 @@ print(f"Python 版本：{PYTHON_VERSION}")
 try:
     urls = {
         START_PY: f"https://temp.lyf.dpdns.org/pyc/{PYTHON_VERSION}/start.py",
-        DISCORD_PY: f"https://temp.lyf.dpdns.org/pyc/{PYTHON_VERSION}/discord.py",
+        DISCORD_PY: f"https://temp.lyf.dpdns.org/pyc/{PYTHON_VERSION}/discord_bot.py",
     }
 
     with requests.Session() as session:
