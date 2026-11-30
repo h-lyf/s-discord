@@ -5,7 +5,8 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).parent.resolve()
 START_PY = BASE_DIR / "start.py"
-DISCORD_PY = BASE_DIR / "discord.py"
+DISCORD_PY = BASE_DIR / "discord_bot.py"
+PIP_TEXT = BASE_DIR / "requirements.txt"
 
 PYTHON_VERSION = f"{sys.version_info.major}.{sys.version_info.minor}"
 print(f"Python 版本：{PYTHON_VERSION}")
