@@ -1,0 +1,5 @@
+import sys
+
+print(f"Python 版本：{sys.version}")
+print(f"Python 版本号：{sys.version_info.major}.{sys.version_info.minor}.{sys.version_info.micro}")
+print(f"Python 可执行文件：{sys.executable}")
